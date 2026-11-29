@@ -1,0 +1,6 @@
+{
+  "name": "TVARITA — Voice Pre-Order & Shared Khata",
+  "description": "Multilingual voice pre-ordering and shared khata ledger for Indian tiffin centers and kirana stores.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
